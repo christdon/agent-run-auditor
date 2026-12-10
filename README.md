@@ -1,6 +1,6 @@
 # agent-run-auditor
 
-[![CI](https://github.com/mikkoatienza/agent-run-auditor/actions/workflows/ci.yml/badge.svg)](https://github.com/mikkoatienza/agent-run-auditor/actions/workflows/ci.yml)
+[![CI](https://github.com/christdon/agent-run-auditor/actions/workflows/ci.yml/badge.svg)](https://github.com/christdon/agent-run-auditor/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
 **Check what a coding agent _did_, not what it _says_ it did.**
@@ -31,7 +31,7 @@ You can change any rule's severity, disable it, or tune its options in YAML. You
 
 ## Quickstart
 ```bash
-pip install "git+https://github.com/mikkoatienza/agent-run-auditor"
+pip install "git+https://github.com/christdon/agent-run-auditor"
 agent-run-auditor init                       # writes auditor.yaml
 agent-run-auditor audit run.jsonl -c auditor.yaml
 agent-run-auditor audit run.jsonl -f sarif -o audit.sarif
